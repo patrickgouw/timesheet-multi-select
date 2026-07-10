@@ -1,0 +1,13 @@
+/* Highlight for selected fields */
+.uren-multifill-selected {
+  outline: 2px solid #0078d4 !important;
+  outline-offset: 1px !important;
+  background-color: rgba(0, 120, 212, 0.08) !important;
+  position: relative;
+}
+
+/* Small badge showing selection count (shown via pseudo on a wrapper if needed) */
+.uren-multifill-selected:focus {
+  outline: 2px solid #005a9e !important;
+  background-color: rgba(0, 90, 158, 0.12) !important;
+}
